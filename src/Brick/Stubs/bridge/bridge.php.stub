@@ -1,0 +1,47 @@
+<?php
+
+declare(strict_types=1);
+
+namespace {{ namespace }}\Bridge;
+
+use AndreBhas\Brick\Brick\Bridge\Contracts\Bridgeable;
+
+/**
+ * {{ module }} Bridge
+ *
+ * Exposes module functionality for cross-module communication
+ * via the InternalGateway.
+ *
+ * ⚠️  Only methods listed in getExposedMethods() can be called
+ * from outside this module.
+ */
+class {{ class }}Bridge implements Bridgeable
+{
+    /**
+     * The unique identifier for this bridge.
+     * Other modules will use this name to call methods:
+     *   app(InternalGateway::class)->call('{{ class }}', 'methodName', $arg1);
+     */
+    public static function getBridgeName(): string
+    {
+        return '{{ class }}';
+    }
+
+    /**
+     * List of methods that external modules are allowed to call.
+     *
+     * @return string[]
+     */
+    public static function getExposedMethods(): array
+    {
+        return [
+            // 'exampleMethod',
+        ];
+    }
+
+    // Add your exposed methods below
+    // public function exampleMethod(int $id): array
+    // {
+    //     return [];
+    // }
+}

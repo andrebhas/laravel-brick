@@ -1,0 +1,13 @@
+<?php
+
+declare(strict_types=1);
+
+use {{ namespace }}\Http\Controllers\{{ class }}Controller;
+use Illuminate\Support\Facades\Route;
+
+Route::prefix('{{ module_lower }}')
+    ->name('{{ module_lower }}.')
+    ->middleware(['web'])
+    ->group(function () {
+        Route::resource('{{ module_lower }}s', {{ class }}Controller::class);
+    });

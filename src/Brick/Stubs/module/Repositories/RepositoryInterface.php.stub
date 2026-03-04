@@ -1,0 +1,30 @@
+<?php
+
+declare(strict_types=1);
+
+namespace {{ namespace }}\Repositories;
+
+use {{ namespace }}\Models\{{ class }};
+use Illuminate\Database\Eloquent\Collection;
+
+/**
+ * Repository interface for {{ class }} entity.
+ */
+interface {{ class }}RepositoryInterface
+{
+    public function all(): Collection;
+
+    public function find(int $id): ?{{ class }};
+
+    /**
+     * @param  array<string, mixed>  $data
+     */
+    public function create(array $data): {{ class }};
+
+    /**
+     * @param  array<string, mixed>  $data
+     */
+    public function update(int $id, array $data): bool;
+
+    public function delete(int $id): bool;
+}

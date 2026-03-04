@@ -1,0 +1,17 @@
+{
+    "name": "{{ name }}",
+    "description": "{{ description }}",
+    "version": "{{ version }}",
+    "namespace": "{{ namespace }}",
+    "active": false,
+    "order": 0,
+    "dependencies": [],
+    "bridge": {
+        "class": "{{ bridge_class }}"
+    },
+    "author": {
+        "name": "",
+        "email": ""
+    },
+    "created": "{{ date }}"
+}

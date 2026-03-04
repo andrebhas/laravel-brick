@@ -1,0 +1,58 @@
+# Modul {{ module }}
+
+**Deskripsi:** {{ description }}
+**Versi:** {{ version }}
+**Dibuat:** {{ date }}
+**Penulis:** {{ author }}
+
+---
+
+## Dependensi
+
+_(Tidak ada dependensi)_
+
+## Struktur
+
+```
+{{ module }}/
+├── Actions/
+├── Models/
+├── Repositories/
+├── Services/
+├── Bridge/       (opsional)
+├── Http/
+├── Database/
+├── Routes/
+├── Resources/
+├── Config/
+├── Providers/
+└── tests/
+```
+
+## Penggunaan
+
+_(Tambahkan dokumentasi internal modul di sini)_
+
+## Cara Mengaktifkan
+
+```bash
+php artisan brick:enable {{ module }}
+```
+
+## Cara Menonaktifkan
+
+```bash
+php artisan brick:disable {{ module }}
+```
+
+## Migrasi
+
+```bash
+php artisan brick:migrate {{ module }}
+```
+
+## Seeder
+
+```bash
+php artisan brick:seed {{ module }}
+```

@@ -1,0 +1,28 @@
+<?php
+
+declare(strict_types=1);
+
+namespace {{ namespace }}\Actions;
+
+use {{ namespace }}\Models\{{ class }};
+use {{ namespace }}\Repositories\{{ class }}RepositoryInterface;
+
+/**
+ * Action: Create{{ class }}
+ *
+ * Handles the use case of creating a new {{ class }} entity.
+ */
+class Create{{ class }}Action
+{
+    public function __construct(
+        protected readonly {{ class }}RepositoryInterface $repository,
+    ) {}
+
+    /**
+     * @param  array<string, mixed>  $data
+     */
+    public function execute(array $data): {{ class }}
+    {
+        return $this->repository->create($data);
+    }
+}

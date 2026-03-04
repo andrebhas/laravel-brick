@@ -1,0 +1,16 @@
+<?php
+
+declare(strict_types=1);
+
+use {{ namespace }}\Actions\Create{{ class }}Action;
+
+test('Create{{ class }}Action can create a {{ class }}', function () {
+    // Arrange
+    $action = app(Create{{ class }}Action::class);
+
+    // Act
+    // $result = $action->execute([]);
+
+    // Assert
+    expect(true)->toBeTrue(); // Replace with real assertions
+});

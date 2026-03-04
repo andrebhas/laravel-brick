@@ -1,0 +1,13 @@
+<?php
+
+declare(strict_types=1);
+
+use {{ namespace }}\Http\Controllers\{{ class }}Controller;
+use Illuminate\Support\Facades\Route;
+
+Route::prefix('api/{{ module_lower }}')
+    ->name('{{ module_lower }}.')
+    ->middleware(['api'])
+    ->group(function () {
+        Route::apiResource('{{ module_lower }}s', {{ class }}Controller::class);
+    });

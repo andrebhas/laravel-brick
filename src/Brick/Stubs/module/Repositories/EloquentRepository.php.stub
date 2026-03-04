@@ -1,0 +1,61 @@
+<?php
+
+declare(strict_types=1);
+
+namespace {{ namespace }}\Repositories;
+
+use {{ namespace }}\Models\{{ class }};
+use Illuminate\Database\Eloquent\Collection;
+
+/**
+ * Eloquent implementation of the {{ class }} repository.
+ */
+class Eloquent{{ class }}Repository implements {{ class }}RepositoryInterface
+{
+    public function __construct(
+        protected readonly {{ class }} $model,
+    ) {}
+
+    public function all(): Collection
+    {
+        return $this->model->all();
+    }
+
+    public function find(int $id): ?{{ class }}
+    {
+        return $this->model->find($id);
+    }
+
+    /**
+     * @param  array<string, mixed>  $data
+     */
+    public function create(array $data): {{ class }}
+    {
+        return $this->model->create($data);
+    }
+
+    /**
+     * @param  array<string, mixed>  $data
+     */
+    public function update(int $id, array $data): bool
+    {
+        $record = $this->find($id);
+
+        if (! $record) {
+            return false;
+        }
+
+        return $record->update($data);
+    }
+
+    public function delete(int $id): bool
+    {
+        $record = $this->find($id);
+
+        if (! $record) {
+            return false;
+        }
+
+        return (bool) $record->delete();
+    }
+}

@@ -1,0 +1,15 @@
+<?php
+
+declare(strict_types=1);
+
+/*
+|--------------------------------------------------------------------------
+| {{ module }} Module - Pest Configuration
+|--------------------------------------------------------------------------
+|
+| This file is the Pest configuration file for the {{ module }} module.
+| Add module-specific test setup, helpers, and uses here.
+|
+*/
+
+uses(Tests\TestCase::class)->in(__DIR__);

@@ -1,0 +1,60 @@
+<?php
+
+declare(strict_types=1);
+
+namespace {{ namespace }}\Http\Controllers;
+
+use {{ namespace }}\Actions\Create{{ class }}Action;
+use {{ namespace }}\Http\Requests\Create{{ class }}Request;
+use {{ namespace }}\Services\{{ class }}Service;
+use Illuminate\Http\JsonResponse;
+use Illuminate\Routing\Controller;
+
+/**
+ * {{ class }} HTTP Controller
+ */
+class {{ class }}Controller extends Controller
+{
+    public function __construct(
+        protected readonly {{ class }}Service $service,
+    ) {}
+
+    public function index(): JsonResponse
+    {
+        $items = $this->service->getAll();
+
+        return response()->json(['data' => $items]);
+    }
+
+    public function store(Create{{ class }}Request $request, Create{{ class }}Action $action): JsonResponse
+    {
+        $item = $action->execute($request->validated());
+
+        return response()->json(['data' => $item], 201);
+    }
+
+    public function show(int $id): JsonResponse
+    {
+        $item = $this->service->findById($id);
+
+        if (! $item) {
+            return response()->json(['message' => '{{ class }} not found.'], 404);
+        }
+
+        return response()->json(['data' => $item]);
+    }
+
+    public function update(Create{{ class }}Request $request, int $id): JsonResponse
+    {
+        $updated = $this->service->update($id, $request->validated());
+
+        return response()->json(['success' => $updated]);
+    }
+
+    public function destroy(int $id): JsonResponse
+    {
+        $deleted = $this->service->delete($id);
+
+        return response()->json(['success' => $deleted]);
+    }
+}

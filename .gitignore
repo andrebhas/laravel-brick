@@ -1,0 +1,33 @@
+/vendor/
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Environment variables
+.env
+.env.backup
+.env.example
+.env.local
+
+# IDEs / Editors
+.idea/
+.vscode/
+*.swp
+*.swo
+.project
+.buildpath
+.settings/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# PHPUnit & Testing
+.phpunit.result.cache
+coverage/
+_reports/
+
+# Cache
+.cache/
+build/

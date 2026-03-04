@@ -1,0 +1,50 @@
+<?php
+
+declare(strict_types=1);
+
+namespace {{ namespace }}\Services;
+
+use {{ namespace }}\Models\{{ class }};
+use {{ namespace }}\Repositories\{{ class }}RepositoryInterface;
+use Illuminate\Database\Eloquent\Collection;
+
+/**
+ * Domain service for {{ class }} business logic.
+ */
+class {{ class }}Service
+{
+    public function __construct(
+        protected readonly {{ class }}RepositoryInterface $repository,
+    ) {}
+
+    public function getAll(): Collection
+    {
+        return $this->repository->all();
+    }
+
+    public function findById(int $id): ?{{ class }}
+    {
+        return $this->repository->find($id);
+    }
+
+    /**
+     * @param  array<string, mixed>  $data
+     */
+    public function create(array $data): {{ class }}
+    {
+        return $this->repository->create($data);
+    }
+
+    /**
+     * @param  array<string, mixed>  $data
+     */
+    public function update(int $id, array $data): bool
+    {
+        return $this->repository->update($id, $data);
+    }
+
+    public function delete(int $id): bool
+    {
+        return $this->repository->delete($id);
+    }
+}

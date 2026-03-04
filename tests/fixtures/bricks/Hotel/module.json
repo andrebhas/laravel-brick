@@ -1,0 +1,17 @@
+{
+    "name": "Hotel",
+    "description": "",
+    "version": "1.0.0",
+    "namespace": "Bricks\\Hotel",
+    "active": false,
+    "order": 0,
+    "dependencies": [],
+    "bridge": {
+        "class": ""
+    },
+    "author": {
+        "name": "",
+        "email": ""
+    },
+    "created": "2026-03-04"
+}
