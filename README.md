@@ -1,8 +1,8 @@
 # 🧱 Laravel Brick
 
-> **"Each module is a brick. Stack them wisely."**
-
 Build modular Laravel applications with a solid foundation. Each module is an independent, self-contained unit (a "brick") that can be composed into robust, scalable applications using Domain-Driven Design principles.
+
+> **"Each module is a brick. Stack them wisely."**
 
 [![PHP](https://img.shields.io/badge/PHP-8.1%2B-777BB4?logo=php)](https://php.net)
 [![Laravel](https://img.shields.io/badge/Laravel-9.x%20|%2010.x%20|%2011.x-FF2D20?logo=laravel)](https://laravel.com)
