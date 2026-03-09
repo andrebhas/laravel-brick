@@ -5,7 +5,7 @@
 Build modular Laravel applications with a solid foundation. Each module is an independent, self-contained unit (a "brick") that can be composed into robust, scalable applications using Domain-Driven Design principles.
 
 [![PHP](https://img.shields.io/badge/PHP-8.1%2B-777BB4?logo=php)](https://php.net)
-[![Laravel](https://img.shields.io/badge/Laravel-9.x%20|%2010.x%20|%2011.x-FF2D20?logo=laravel)](https://laravel.com)
+[![Laravel](https://img.shields.io/badge/Laravel-9.x%20|%2010.x%20|%2011.x%20|%2012.x-FF2D20?logo=laravel)](https://laravel.com)
 [![License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Tests](https://img.shields.io/badge/Tests-Pest-green)](https://pestphp.com)
 
@@ -31,7 +31,7 @@ Build modular Laravel applications with a solid foundation. Each module is an in
 ## 📋 Requirements
 
 - PHP **8.1** or higher
-- Laravel **9.x**, **10.x**, or **11.x**
+- Laravel **9.x**, **10.x**, **11.x**, or **12.x**
 
 ---
 

@@ -2,7 +2,7 @@
 
 **Deskripsi:** Module Hotel
 **Versi:** 1.0.0
-**Dibuat:** 2026-03-04
+**Dibuat:** 2026-03-09
 **Penulis:** Unknown
 
 ---
